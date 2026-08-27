@@ -20,3 +20,5 @@ This is my first Python program. It prints a message to the screen
 - Print a personalized greeting
 - Add comments
 
+## Author
+Created by Mitchell Blade as part of my Computer Science I coursework
