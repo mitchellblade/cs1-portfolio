@@ -10,10 +10,11 @@ This program asked the user for an error tolerance. Then the program prints a pi
 
 
 ## What I learned
-
+- Managing multiple variables in a while loop
+- 
 
 ## Future Improvements
-
+- Using while loops to expand programming possibilities
 
 ## Author
 Created by Mitchell Blade as part of my Computer Science I coursework.
