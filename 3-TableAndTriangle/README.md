@@ -1,24 +1,19 @@
-# Hello World
+# Triangle And Table
 
 ## Description
-This is my first Python program. It prints a message to the screen
+This Python program takes a number of rows and columns that the user chooses. The program then makes a rectangle and triangle of asterisks with the designated dimensions.
 
 ## Skills Practiced
-- Writing a Python program
-- Using the "print" function
-- Running a program successfully
-- Uploading a project to GitHub
+- Using a loop
+- Using a counter
+- Having multiple functions
 
 ## What I learned
-- How to create a Python file
-- How to display output using "print"
-- How to save and organize programming projects
-- How to upload a project to GitHub
+- How to print an object on multiple lines
+- Keeping track of multiple variables
 
 ## Future Improvements
-- As the user for their name
-- Print a personalized greeting
-- Add comments
+- Use a defined function for my program instead of having it in the main
 
 ## Author
 Created by Mitchell Blade as part of my Computer Science I coursework
