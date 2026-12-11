@@ -1,7 +1,7 @@
-# Hello World
+# User Information
 
 ## Description
-This is my first Python program. It prints a message to the screen
+This program takes 
 
 ## Skills Practiced
 - Writing a Python program
