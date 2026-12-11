@@ -1,24 +1,19 @@
-# Hello World
+# Cramer’s Rule
 
 ## Description
-This is my first Python program. It prints a message to the screen
+This program takes three linear equations from a user and results in the determinant and unique solutions through matrices.
 
 ## Skills Practiced
-- Writing a Python program
-- Using the "print" function
-- Running a program successfully
-- Uploading a project to GitHub
+- Using a custom function
+- Math with multiple variables
 
 ## What I learned
-- How to create a Python file
-- How to display output using "print"
-- How to save and organize programming projects
-- How to upload a project to GitHub
+- Creating a matrix with rows and columns
+- Calling rows and columns
+- Rows and columns start at 0
 
 ## Future Improvements
-- As the user for their name
-- Print a personalized greeting
-- Add comments
+- Shorten the code by taking advantage of functions
 
 ## Author
 Created by Mitchell Blade as part of my Computer Science I coursework
