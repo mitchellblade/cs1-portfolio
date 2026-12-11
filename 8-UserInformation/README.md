@@ -1,24 +1,19 @@
 # User Information
 
 ## Description
-This program takes 
+This program takes many personal inputs from the user and displays them after being gathered. It uses a custom class and function inside of the class.
 
 ## Skills Practiced
-- Writing a Python program
-- Using the "print" function
-- Running a program successfully
-- Uploading a project to GitHub
+- Utilizing a loop to get possible inputs from multiple users
+- Gathering information from a user and storing it
 
 ## What I learned
-- How to create a Python file
-- How to display output using "print"
-- How to save and organize programming projects
-- How to upload a project to GitHub
+- The formation of a custom class
+- Custom functions inside the class
+- Calling on the class
 
 ## Future Improvements
-- As the user for their name
-- Print a personalized greeting
-- Add comments
+- Using getters/setters
 
 ## Author
 Created by Mitchell Blade as part of my Computer Science I coursework
