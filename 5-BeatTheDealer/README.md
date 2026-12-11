@@ -1,24 +1,21 @@
-# Hello World
+# Beat The Dealer
 
 ## Description
-This is my first Python program. It prints a message to the screen
+This Python program contains a game with concepts similar to blackjack. It asks user if they want to roll the dice again or stop with the goal being to reach 21.
 
 ## Skills Practiced
-- Writing a Python program
-- Using the "print" function
-- Running a program successfully
-- Uploading a project to GitHub
+- Using “STOP” to end a loop
+- Using .upper() to include all capitalization
+- Using function that are called on in the main program
+
 
 ## What I learned
-- How to create a Python file
-- How to display output using "print"
-- How to save and organize programming projects
-- How to upload a project to GitHub
+- Importing modules
+- Custom functions for probability
 
 ## Future Improvements
-- As the user for their name
-- Print a personalized greeting
-- Add comments
+- Make ties more reliable
+- Implement a system that is truly random
 
 ## Author
 Created by Mitchell Blade as part of my Computer Science I coursework
